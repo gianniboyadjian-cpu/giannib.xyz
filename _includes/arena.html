@@ -1,0 +1,2 @@
+<div class="arena"{% if include.channel %} data-channel="{{ include.channel | escape }}"{% else %} data-user="{{ site.arena_user }}" data-rows="{{ site.arena_rows }}" data-hide="{{ site.arena_hide | join: "," }}"{% endif %}><p class="note">loading from are.na…</p></div>
+<script src="/arena.js" defer></script>

@@ -1,0 +1,18 @@
+title: gianni b
+url: https://giannib.xyz
+timezone: America/Los_Angeles
+future: true
+exclude: [README.md]
+
+# Are.na: the channels at the bottom of the home page
+arena_user: gio-green-pills
+arena_rows: 6        # rows shown before "more channels"
+arena_hide: []       # channel slugs to leave out, e.g. [my-personal-hub, gifs-3t6nclq6ea]
+
+collections:
+  words:
+    output: false
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post, permalink: "/posts/:title/" }

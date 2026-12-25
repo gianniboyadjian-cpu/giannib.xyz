@@ -1,0 +1,22 @@
+---
+layout: default
+title: a word
+permalink: /a-word/
+---
+<h1 class="sr">a word</h1>
+{% assign colors = site.data.colors %}
+{% assign words = site.words | sort: "path" | reverse %}
+<div class="wall">
+{% if words.size > 0 %}
+{% for word in words %}
+  {% assign i = words.size | minus: forloop.index | modulo: colors.size %}
+  {% assign color = colors[i] %}
+  {% if word.color %}{% assign named = colors | where: "name", word.color | first %}{% if named %}{% assign color = named %}{% endif %}{% endif %}
+  <div class="word" style="background:{{ color.hex }};color:{{ color.type }}">{{ word.content | markdownify }}</div>
+{% endfor %}
+{% else %}
+{% for color in colors %}
+  <div class="word" style="background:{{ color.hex }};color:{{ color.type }}"><p>placeholder</p></div>
+{% endfor %}
+{% endif %}
+</div>

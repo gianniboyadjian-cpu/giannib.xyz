@@ -1,0 +1,20 @@
+---
+layout: default
+---
+{% assign post = site.posts.first %}
+<section class="latest">
+{% if post %}
+  <article class="post">
+    <h1><a href="{{ post.url }}">{{ post.title | escape }}</a></h1>
+    <time datetime="{{ post.date | date: "%Y-%m-%d" }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+    <div class="body">{{ post.excerpt }}</div>
+    <p><a href="{{ post.url }}">keep reading</a></p>
+  </article>
+{% else %}
+  <div class="placeholder">newest post goes here</div>
+{% endif %}
+</section>
+<section class="channels">
+  <h2><a href="https://www.are.na/{{ site.arena_user }}">are.na</a></h2>
+  {% include arena.html %}
+</section>

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title }}</title>
+<link rel="icon" href="/home.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<nav aria-label="Main">
+  <a class="home" href="/" aria-label="home"{% if page.url == "/" %} aria-current="page"{% endif %}><svg viewBox="0 0 13 12" width="20" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M6 0h1v1h1v1h1v1h1v1h1v1h1v1h1v1h-2v5H8V8H5v4H2V7H0V6h1V5h1V4h1V3h1V2h1V1h1z"/></svg></a>
+  <a href="/now/"{% if page.url == "/now/" %} aria-current="page"{% endif %}>now</a>
+  <a href="/playground/"{% if page.url == "/playground/" %} aria-current="page"{% endif %}>playground</a>
+  <a href="/a-word/"{% if page.url == "/a-word/" %} aria-current="page"{% endif %}>a word</a>
+  <a href="/archive/"{% if page.url == "/archive/" %} aria-current="page"{% endif %}>archive</a>
+</nav>
+<main>
+{{ content }}
+</main>
+</body>
+</html>
