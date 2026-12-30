@@ -27,6 +27,8 @@ https://www.naiveweekly.com/
 
 I’ve also compiled an are.na channel of a few sites that match that vibe. Many of which originate from the Poetic Web. 
 
-Here: {% include arena.html channel="poetic-web-o9kgbnivw3i" %}
-
+Here:
 Enjoy
+{% include arena.html channel="poetic-web-o9kgbnivw3i" %}
+
+
